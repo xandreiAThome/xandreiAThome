@@ -30,6 +30,7 @@
 
 ## <h2> <img src="https://img.shields.io/badge/Current%20Projects-Blue?style=for-the-badge&color=007BFF"/> </h2>
 - Homelab rabbit hole w/ <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" width="100">
+- MCP integrations with homelab services
 
 <br>
 
